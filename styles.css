@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f7fb;
+  color: #222;
+}
+
+.site-header,
+.site-footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  background-color: rgb(3, 3, 68);
+  color: #fff;
+}
+
+.site-header h1 {
+  margin: 0 0 0.5rem;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.form-container {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 700px;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.form-container h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+label,
+legend {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #bfc7d1;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #fff;
+}
+
+textarea {
+  resize: vertical;
+}
+
+fieldset {
+  border: 1px solid #d3dbe5;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.radio-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.radio-group label {
+  margin: 0;
+  font-weight: normal;
+}
+
+button {
+  width: 100%;
+  padding: 0.9rem;
+  font-size: 1rem;
+  font-weight: bold;
+  color: white;
+  background-color: #1f3c88;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  transition: box-shadow 0.3s ease;
+  transform: scale(1);
+}
+
+button:hover {
+  background-color: #162d66;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  transform: scale(1.1);
+}
+/* The color combination of white as the main background and blue for the header and footer section is easy on the eyes. Black words makes the form looks over clear when reading.  The "Submit" button increases scale by one and changes into a deep blue color with shadow when it is hovered over so the people know they are clicking the submit button */

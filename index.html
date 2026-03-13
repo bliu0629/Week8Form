@@ -1,0 +1,115 @@
+<!DOCTYPE html> 
+<html>
+<head>
+  <title>Course Contact Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+ <header class="site-header">
+    <h1>Course Contact Form</h1>
+    <p>Use This Form If You Have Any Course-Related Question(s)
+  </header>
+
+  <main>
+    <section class="form-container" aria-labelledby="form-heading">
+      <h2 id="form-heading">Please Fill Out</h2>
+<form
+  action="https://formspree.io/f/maqpjlea"
+  method="POST"
+>
+<div class="form-group">
+    <label for="full-name">Full Name</label>
+    <input
+      type="text"
+      id="full-name"
+          name="full_name"
+          required
+          autocomplete="name"
+          />
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email Address</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        required
+        autocomplete="email"
+          />
+    </div>
+
+    <div class="form-group">
+      <label for="course-section">Course Section</label>
+        <select id="course-section" name="course_section" required>
+          <option value="">Select your section</option>
+          <option value="section-1">Section 001</option>
+          <option value="section-2">Section 002</option>
+          <option value="section-3">Section 003</option>
+          <option value="section-4">Section 004</option>
+          </select>
+      </div>
+
+      <fieldset class="form-group">
+        <legend>Reason for Contact</legend>
+
+        <div class="radio-group">
+          <input
+            type="radio"
+            id="question"
+            name="reason_for_contact"
+            value="Question"
+            required
+            />
+          <label for="question">Question</label>
+        </div>
+
+        <div class="radio-group">
+          <input
+            type="radio"
+            id="feedback"
+            name="reason_for_contact"
+            value="Feedback"
+            />
+          <label for="feedback">Feedback</label>
+        </div>
+
+        <div class="radio-group">
+          <input
+            type="radio"
+            id="assignment-help"
+            name="reason_for_contact"
+            value="Assignment Help"
+          />
+          <label for="assignment-help">Assignment Help</label>
+        </div>
+
+        <div class="radio-group">
+          <input
+            type="radio"
+            id="other"
+            name="reason_for_contact"
+            value="Other"
+          />
+          <label for="other">Other</label>
+        </div>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="message">Leave a Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+  </form>
+  <footer class="site-footer">
+    <p>&copy; 2026 Contact Form</p>
+  </footer>
+</html>
